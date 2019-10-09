@@ -1,8 +1,8 @@
-For pressio, the Kanban stages are:
+For pressio, the current (simplified) Kanban stages are:
 
-* todo_: Every issue that gets created is automatically in the backlog
-* _ToDo_: Items a higher in the backlog that could be ready to work soon.
-* _Selected_: Items scoped and ready to be worked next.
-* In Progress: Issues we are actively being worked (or have already started to be worked even if they are stalled).
-* In Review: Issues that are complete but need to be reviewed or are in review.
-* Done: Issues have been completed and are providing real value to the customer. (Closed issues without a
+* _backlog_: things to do.
+* _development-in progress_: items that are being worked on.
+* _development-done_: items that are completed from an implementation standpoint.
+* _testing/review-in progress_: items that are being tested and reviewed.
+* _testing/review-done_: items that passed the testing and review process.
+* _deployed_: items have been pushed to mainstream pressio and are usable. 
