@@ -1,6 +1,6 @@
 For pressio, the Kanban stages are:
 
-* _Backlog_: Every issue that gets created is automatically in the backlog
+* todo_: Every issue that gets created is automatically in the backlog
 * _ToDo_: Items a higher in the backlog that could be ready to work soon.
 * _Selected_: Items scoped and ready to be worked next.
 * In Progress: Issues we are actively being worked (or have already started to be worked even if they are stalled).
