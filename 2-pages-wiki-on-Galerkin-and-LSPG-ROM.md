@@ -1,3 +1,4 @@
-![](file:///Users/ckhoang/Desktop/SANDIA/PROJECTS/pressio/wiki_images/alpha=4.pdf)
+Consider solving a system of nonlinear equations
+http://www.sciweavers.org/tex2img.php?eq=%24r%28w%29%3D0%24&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0
+where http://www.sciweavers.org/tex2img.php?eq=%24w%20%5Cin%20%5Cmathbb%7BR%7D%5EN%24&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0 is the state vector and http://www.sciweavers.org/tex2img.php?eq=%24r%3A%20%5Cmathbb%7BR%7D%5EN%20%5Crightarrow%20%5Cmathbb%7BR%7D%5EN%24&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0 is the nonlinear residual operator.
 
-![](http://www.sciweavers.org/tex2img.php?eq=%24%5Cbeta%3D3%24&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
