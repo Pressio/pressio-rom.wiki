@@ -1,4 +1,8 @@
-Chi Hoang: I will embed a figure with equations to this section, like the below ...
 
+![page1](https://i.imgur.com/pSG4th5.png)
 
-![DD](https://i.imgur.com/Yrw21Dy.png)
+![page2](https://i.imgur.com/nXTuyIO.png)
+
+![page3](https://i.imgur.com/cgBmzjj.png)
+
+![page4](https://i.imgur.com/chxFhbW.png)
