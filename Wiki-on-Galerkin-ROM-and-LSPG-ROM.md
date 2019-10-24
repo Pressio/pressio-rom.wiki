@@ -38,5 +38,8 @@ where the approximate solution is <a href="https://www.codecogs.com/eqnedit.php?
 There are many works in literature to solve eq. (6) (i.e., Galerkin ROM), hence we will not describe it here, but rather proceed with eq. (7).
 
 ## Least-squares Petrov-Galerkin reduced-order model (LSPG-ROM)
+Solving eq. (7) amounts to solving a nonlinear least-squares problem. The two most popular approaches for this are Gauss-Newton approach and the Levenberg-Marquardt (trust-region) method. We adopt the Gauss-Newton approach, which implies solving a sequence of linear-squares problems of the form
+
+
 
 
