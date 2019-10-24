@@ -23,3 +23,20 @@ with <a href="https://www.codecogs.com/eqnedit.php?latex=\hat{\boldsymbol{w}}&sp
 
 which is a system of <a href="https://www.codecogs.com/eqnedit.php?latex=N" target="_blank"><img src="https://latex.codecogs.com/svg.latex?N" title="N" /></a> equations in <a href="https://www.codecogs.com/eqnedit.php?latex=n" target="_blank"><img src="https://latex.codecogs.com/svg.latex?n" title="n" /></a> unknowns <a href="https://www.codecogs.com/eqnedit.php?latex=\hat{\boldsymbol{w}}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\hat{\boldsymbol{w}}" title="\hat{\boldsymbol{w}}" /></a>. As this is an overdetermined system, it may not have a solution.
 
+There are two ways to compute a unique solution <a href="https://www.codecogs.com/eqnedit.php?latex=\hat{\boldsymbol{w}}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\hat{\boldsymbol{w}}" title="\hat{\boldsymbol{w}}" /></a>: via Galerkin projection
+
+(6) <a href="https://www.codecogs.com/eqnedit.php?latex=\boldsymbol{V}^T&space;\boldsymbol{r}&space;\left(&space;\bar{\boldsymbol{w}}&space;&plus;&space;\boldsymbol{V}&space;\hat{\boldsymbol{w}}_{\rm&space;G}&space;\right&space;)&space;=&space;0" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\boldsymbol{V}^T&space;\boldsymbol{r}&space;\left(&space;\bar{\boldsymbol{w}}&space;&plus;&space;\boldsymbol{V}&space;\hat{\boldsymbol{w}}_{\rm&space;G}&space;\right&space;)&space;=&space;0" title="\boldsymbol{V}^T \boldsymbol{r} \left( \bar{\boldsymbol{w}} + \boldsymbol{V} \hat{\boldsymbol{w}}_{\rm G} \right ) = 0" /></a>
+
+where the approximate solution is <a href="https://www.codecogs.com/eqnedit.php?latex=\tilde{\boldsymbol{w}}_{\rm&space;G}&space;:=&space;\bar{\boldsymbol{w}}&space;&plus;&space;\boldsymbol{V}&space;\hat{\boldsymbol{w}}_{\rm&space;G}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\tilde{\boldsymbol{w}}_{\rm&space;G}&space;:=&space;\bar{\boldsymbol{w}}&space;&plus;&space;\boldsymbol{V}&space;\hat{\boldsymbol{w}}_{\rm&space;G}" title="\tilde{\boldsymbol{w}}_{\rm G} := \bar{\boldsymbol{w}} + \boldsymbol{V} \hat{\boldsymbol{w}}_{\rm G}" /></a>, or via least-squares Petrov-Galerkin (LSPG) projection
+
+(7) <a href="https://www.codecogs.com/eqnedit.php?latex=\hat{\boldsymbol{w}}_{\rm&space;PG}&space;=&space;\arg&space;\min_{\boldsymbol{y}&space;\in&space;\mathbb{R}^n}&space;\|&space;\boldsymbol{r}&space;\left(&space;\bar{\boldsymbol{w}}&space;&plus;&space;\boldsymbol{V}&space;\boldsymbol{y}&space;\right&space;)&space;\|_2^2" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\hat{\boldsymbol{w}}_{\rm&space;PG}&space;=&space;\arg&space;\min_{\boldsymbol{y}&space;\in&space;\mathbb{R}^n}&space;\|&space;\boldsymbol{r}&space;\left(&space;\bar{\boldsymbol{w}}&space;&plus;&space;\boldsymbol{V}&space;\boldsymbol{y}&space;\right&space;)&space;\|_2^2" title="\hat{\boldsymbol{w}}_{\rm PG} = \arg \min_{\boldsymbol{y} \in \mathbb{R}^n} \| \boldsymbol{r} \left( \bar{\boldsymbol{w}} + \boldsymbol{V} \boldsymbol{y} \right ) \|_2^2" /></a>
+
+where the approximate solution is <a href="https://www.codecogs.com/eqnedit.php?latex=\tilde{\boldsymbol{w}}_{\rm&space;PG}&space;:=&space;\bar{\boldsymbol{w}}&space;&plus;&space;\boldsymbol{V}&space;\hat{\boldsymbol{w}}_{\rm&space;PG}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\tilde{\boldsymbol{w}}_{\rm&space;PG}&space;:=&space;\bar{\boldsymbol{w}}&space;&plus;&space;\boldsymbol{V}&space;\hat{\boldsymbol{w}}_{\rm&space;PG}" title="\tilde{\boldsymbol{w}}_{\rm PG} := \bar{\boldsymbol{w}} + \boldsymbol{V} \hat{\boldsymbol{w}}_{\rm PG}" /></a>. As the GNAT method is based on LSPG, we proceed with this approach.
+
+
+## Galerkin ROM
+There are many works in literature to solve eq. (6) (i.e., Galerkin ROM), hence we will not describe it here, but rather proceed with eq. (7).
+
+## Least-squares Petrov-Galerkin reduced-order model (LSPG-ROM)
+
+
