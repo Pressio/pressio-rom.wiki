@@ -46,7 +46,7 @@ Solving eq. (7) amounts to solving a nonlinear least-squares problem. The two mo
 
 (10) <a href="https://www.codecogs.com/eqnedit.php?latex=\tilde{\boldsymbol{w}}^{(k)}_{\rm&space;PG}&space;:=&space;\bar{\boldsymbol{w}}&space;&plus;&space;\boldsymbol{V}&space;\hat{\boldsymbol{w}}^{(k)}_{\rm&space;PG}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\tilde{\boldsymbol{w}}^{(k)}_{\rm&space;PG}&space;:=&space;\bar{\boldsymbol{w}}&space;&plus;&space;\boldsymbol{V}&space;\hat{\boldsymbol{w}}^{(k)}_{\rm&space;PG}" title="\tilde{\boldsymbol{w}}^{(k)}_{\rm PG} := \bar{\boldsymbol{w}} + \boldsymbol{V} \hat{\boldsymbol{w}}^{(k)}_{\rm PG}" /></a>
 
-Then, the approximation upon convergence is <a href="https://www.codecogs.com/eqnedit.php?latex=\tilde{\boldsymbol{w}}_{\rm&space;PG}&space;=&space;\tilde{\boldsymbol{w}}^{(K_{\rm&space;PG})}_{\rm&space;PG}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\tilde{\boldsymbol{w}}_{\rm&space;PG}&space;=&space;\tilde{\boldsymbol{w}}^{(K_{\rm&space;PG})}_{\rm&space;PG}" title="\tilde{\boldsymbol{w}}_{\rm PG} = \tilde{\boldsymbol{w}}^{(K_{\rm PG})}_{\rm PG}" /></a> and <a href="https://www.codecogs.com/eqnedit.php?latex=\hat{\boldsymbol{w}}_{\rm&space;PG}&space;=&space;\hat{\boldsymbol{w}}^{(K)}_{\rm&space;PG}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\hat{\boldsymbol{w}}_{\rm&space;PG}&space;=&space;\hat{\boldsymbol{w}}^{(K)}_{\rm&space;PG}" title="\hat{\boldsymbol{w}}_{\rm PG} = \hat{\boldsymbol{w}}^{(K)}_{\rm PG}" /></a>. Note that the normal equation form of (8) is 
+Then, the approximation upon convergence is <a href="https://www.codecogs.com/eqnedit.php?latex=\tilde{\boldsymbol{w}}_{\rm&space;PG}&space;=&space;\tilde{\boldsymbol{w}}^{(K_{\rm&space;PG})}_{\rm&space;PG}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\tilde{\boldsymbol{w}}_{\rm&space;PG}&space;=&space;\tilde{\boldsymbol{w}}^{(K_{\rm&space;PG})}_{\rm&space;PG}" title="\tilde{\boldsymbol{w}}_{\rm PG} = \tilde{\boldsymbol{w}}^{(K_{\rm PG})}_{\rm PG}" /></a> and <a href="https://www.codecogs.com/eqnedit.php?latex=\hat{\boldsymbol{w}}_{\rm&space;PG}&space;=&space;\hat{\boldsymbol{w}}^{(K)}_{\rm&space;PG}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\hat{\boldsymbol{w}}_{\rm&space;PG}&space;=&space;\hat{\boldsymbol{w}}^{(K)}_{\rm&space;PG}" title="\hat{\boldsymbol{w}}_{\rm PG} = \hat{\boldsymbol{w}}^{(K)}_{\rm PG}" /></a> <sup>[1](#myfootnote1)</sup>. Note that the normal equation form of (8) is 
 
 (11) <a href="https://www.codecogs.com/eqnedit.php?latex=\boldsymbol{V}^T&space;{\boldsymbol{J}^{(k)}}^T&space;\boldsymbol{J}^{(k)}&space;\boldsymbol{V}&space;\delta&space;\hat{\boldsymbol{w}}^{(k)}_{\rm&space;PG}&space;=&space;-&space;\boldsymbol{V}^T&space;{\boldsymbol{J}^{(k)}}^T&space;\boldsymbol{r}^{(k)},&space;\qquad&space;k=1,\ldots,K_{\rm&space;PG}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\boldsymbol{V}^T&space;{\boldsymbol{J}^{(k)}}^T&space;\boldsymbol{J}^{(k)}&space;\boldsymbol{V}&space;\delta&space;\hat{\boldsymbol{w}}^{(k)}_{\rm&space;PG}&space;=&space;-&space;\boldsymbol{V}^T&space;{\boldsymbol{J}^{(k)}}^T&space;\boldsymbol{r}^{(k)},&space;\qquad&space;k=1,\ldots,K_{\rm&space;PG}" title="\boldsymbol{V}^T {\boldsymbol{J}^{(k)}}^T \boldsymbol{J}^{(k)} \boldsymbol{V} \delta \hat{\boldsymbol{w}}^{(k)}_{\rm PG} = - \boldsymbol{V}^T {\boldsymbol{J}^{(k)}}^T \boldsymbol{r}^{(k)}, \qquad k=1,\ldots,K_{\rm PG}" /></a>
 
@@ -70,8 +70,15 @@ To implement this most simply in a solver, we recommend the following steps:
 Unfortunately, note that this implementation is not efficient as steps 1-4 above require algebraic operations that scale with the dimension of the original full-order model <a href="https://www.codecogs.com/eqnedit.php?latex=N" target="_blank"><img src="https://latex.codecogs.com/svg.latex?N" title="N" /></a>.
 
 
+# Hyper-reduction model
+
+## Collocation + LSPG ROM
+
+## GNAT: gappy POD + LSPG
 
 
 
-
+Footnote:
+=========
+<a name="myfootnote1">1</a>: In the event of an unsteady simulation, the initial guess for the generalized coordinates is taken to be the generalized coordinates at the previous time step.
 
