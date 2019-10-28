@@ -39,9 +39,7 @@ where the approximate solution is <a href="https://www.codecogs.com/eqnedit.php?
 
 
 ## Galerkin ROM
-(6) is readily a system of <a href="https://www.codecogs.com/eqnedit.php?latex=n" target="_blank"><img src="https://latex.codecogs.com/svg.latex?n" title="n" /></a> equations in <a href="https://www.codecogs.com/eqnedit.php?latex=n" target="_blank"><img src="https://latex.codecogs.com/svg.latex?n" title="n" /></a> unknowns, hence the solution procedure is straightforward. 
-
-In the following, we illustrate the Galerkin ROM by a specific example?
+(6) is readily a system of <a href="https://www.codecogs.com/eqnedit.php?latex=n" target="_blank"><img src="https://latex.codecogs.com/svg.latex?n" title="n" /></a> equations in <a href="https://www.codecogs.com/eqnedit.php?latex=n" target="_blank"><img src="https://latex.codecogs.com/svg.latex?n" title="n" /></a> unknowns, hence the solution procedure is straightforward. Describe: ...
 
 
 ## Least-squares Petrov-Galerkin reduced-order model (LSPG-ROM)
