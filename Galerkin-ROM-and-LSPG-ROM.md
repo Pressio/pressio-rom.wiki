@@ -1,5 +1,5 @@
 # Full-order model (FOM)
-Consider solving a linear system of nonlinear equations
+Consider solving a linear system of (non)linear equations
 
 (1) <a href="https://www.codecogs.com/eqnedit.php?latex=\boldsymbol{r}(\boldsymbol{w})=0" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\boldsymbol{r}(\boldsymbol{w})=0" title="\boldsymbol{r}(\boldsymbol{w})=0" /></a>
 
