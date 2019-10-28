@@ -39,7 +39,10 @@ where the approximate solution is <a href="https://www.codecogs.com/eqnedit.php?
 
 
 ## Galerkin ROM
-Solving eq. (6): coming soon ...
+(6) is readily a system of <a href="https://www.codecogs.com/eqnedit.php?latex=n" target="_blank"><img src="https://latex.codecogs.com/svg.latex?n" title="n" /></a> equations in <a href="https://www.codecogs.com/eqnedit.php?latex=n" target="_blank"><img src="https://latex.codecogs.com/svg.latex?n" title="n" /></a> unknowns, hence the solution procedure is straightforward. 
+
+In the following, we illustrate the Galerkin ROM by a specific example?
+
 
 ## Least-squares Petrov-Galerkin reduced-order model (LSPG-ROM)
 Solving eq. (7) amounts to solving a nonlinear least-squares problem. The two most popular approaches for this are Gauss-Newton approach and the Levenberg-Marquardt (trust-region) method. We adopt the Gauss-Newton approach, which implies solving a sequence of linear-squares problems of the form
