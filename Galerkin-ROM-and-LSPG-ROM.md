@@ -35,7 +35,7 @@ where the approximate solution is <a href="https://www.codecogs.com/eqnedit.php?
 
 
 ## Galerkin ROM
-There are many works in literature to solve eq. (6) (i.e., Galerkin ROM), hence we will not describe it here but rather proceed with eq. (7).
+Solving eq. (6): coming soon ...
 
 ## Least-squares Petrov-Galerkin reduced-order model (LSPG-ROM)
 Solving eq. (7) amounts to solving a nonlinear least-squares problem. The two most popular approaches for this are Gauss-Newton approach and the Levenberg-Marquardt (trust-region) method. We adopt the Gauss-Newton approach, which implies solving a sequence of linear-squares problems of the form
@@ -68,13 +68,6 @@ To implement this most simply in a solver, we recommend the following steps:
 7. Set <a href="https://www.codecogs.com/eqnedit.php?latex=k&space;\leftarrow&space;k&plus;1" target="_blank"><img src="https://latex.codecogs.com/svg.latex?k&space;\leftarrow&space;k&plus;1" title="k \leftarrow k+1" /></a> and return to step 1.
 
 Unfortunately, note that this implementation is not efficient as steps 1-4 above require algebraic operations that scale with the dimension of the original full-order model <a href="https://www.codecogs.com/eqnedit.php?latex=N" target="_blank"><img src="https://latex.codecogs.com/svg.latex?N" title="N" /></a>.
-
-
-# Hyper-reduction model
-
-## Collocation + LSPG ROM
-
-## GNAT: gappy POD + LSPG
 
 
 
