@@ -1,4 +1,4 @@
-Welcome to the pressio wiki!
+Welcome to the `pressio` wiki!
 
 # Code Structure 
 The structure of the code is described [here](https://github.com/Pressio/pressio/wiki/Structure-of-pressio).
