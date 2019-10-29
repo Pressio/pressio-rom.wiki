@@ -11,7 +11,7 @@ Some sample lines for configuring pressio can be found [here](https://github.com
 # List of APIs 
 [Sample class](https://github.com/Pressio/pressio/wiki/API-for-explicit-steppers) satisfying the API for explicit stepper.
 
-[Sample class](https://github.com/Pressio/pressio/wiki/API-for-implicit-steppers) satisfying the API for *regular* implicit steppers like Euler or BDF2. This however is not valid for Arbitrary ode implicit stepper where the user is in charge of computing the time-discrete operators. 
+[Sample class](https://github.com/Pressio/pressio/wiki/API-for-implicit-steppers) satisfying the API for *regular* implicit steppers like Euler or BDF2. This however is not valid for Arbitrary ode implicit stepper where the user is in charge of computing the time-discrete operators, for which a valid api can be seen [here](https://github.com/Pressio/pressio/wiki/API-for-implicit-arbitrary-stepper).
 
 [Sample class](https://github.com/Pressio/pressio/wiki/Adapter-velocity-based-API-for-LSPG) satisfying the *velocity-based API* for running unsteady LSPG.
 
