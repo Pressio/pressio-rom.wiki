@@ -1,4 +1,4 @@
-Sample CMake configure line for building all `pressio` tests with mpi, trilinos, gtest and eigen enabled:
+Sample CMake configure line for building all `pressio` tests (both unit and regression) with mpi, trilinos, gtest and eigen enabled:
 ```bash
 cmake -D CMAKE_BUILD_TYPE:STRING=Debug \
 -D CMAKE_VERBOSE_MAKEFILE:BOOL=TRUE \
@@ -28,7 +28,7 @@ cmake -D CMAKE_BUILD_TYPE:STRING=Debug \
 <where-your-pressio-source-is>
 ```
 
-Sample CMake configure line for building all `pressio` tests with gtest and eigen enabled:
+Sample CMake configure line for building all `pressio` tests (both unit and regression) with gtest and eigen enabled:
 ```bash
 cmake -D CMAKE_BUILD_TYPE:STRING=Debug \
 -D CMAKE_VERBOSE_MAKEFILE:BOOL=TRUE \
