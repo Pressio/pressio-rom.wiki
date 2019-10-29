@@ -16,7 +16,7 @@ Some sample lines for configuring pressio can be found [here](https://github.com
 
 [Sample class](https://github.com/Pressio/pressio/wiki/Adapter-velocity-based-API-for-LSPG) satisfying the *velocity-based API* for running unsteady LSPG.
 
-
+[Sample class](https://github.com/Pressio/pressio/wiki/Adapter-residual-based-API-for-LSPG) satisfying the *residual-based API* for running unsteady LSPG.
 
 
 *More soon*
