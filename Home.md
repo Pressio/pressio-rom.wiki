@@ -11,6 +11,11 @@ Some sample lines for configuring pressio can be found [here](https://github.com
 # List of APIs 
 [Sample class](https://github.com/Pressio/pressio/wiki/API-for-explicit-steppers) satisfying the API for explicit stepper.
 
+[Sample class](https://github.com/Pressio/pressio/wiki/API-for-implicit-steppers) satisfying the API for implicit steppers.
+
 [Sample class](https://github.com/Pressio/pressio/wiki/Adapter-velocity-based-API-for-LSPG) satisfying the *velocity-based API* for running unsteady LSPG.
+
+
+
 
 *More soon*
