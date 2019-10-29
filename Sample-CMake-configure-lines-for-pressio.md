@@ -36,12 +36,6 @@ cmake -D CMAKE_BUILD_TYPE:STRING=Debug \
 -D CMAKE_CXX_COMPILER:FILEPATH=<your-cxx-compiler-wrapper> \
 -D PRESSIO_ENABLE_TESTS:BOOL=ON \
 \
--D PRESSIO_ENABLE_TPL_BLAS=ON \
--D BLAS_DIR=/opt/local \ 
-\
--D PRESSIO_ENABLE_TPL_LAPACK=ON \
--D LAPACK_DIR=/opt/local \
-\
 -D PRESSIO_ENABLE_TPL_EIGEN=ON \
 -D EIGEN_INCLUDE_DIR=<where-your-eigen-is> \
 -D GTEST_ROOT=<root-of-your-gtest> \
