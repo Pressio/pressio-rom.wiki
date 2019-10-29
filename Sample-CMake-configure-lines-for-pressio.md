@@ -1,4 +1,4 @@
-Sample CMake configure line for building all `pressio` tests (both unit and regression) with mpi, trilinos, gtest and eigen enabled:
+Sample CMake configure line for building all `pressio` tests (both unit and regression) with mpi, trilinos, gtest and eigen enabled (provided you already have mpi, trilinos, gtest and eigen):
 ```bash
 cmake \
 -D CMAKE_BUILD_TYPE:STRING=Debug \
@@ -10,10 +10,10 @@ cmake \
 -D PRESSIO_ENABLE_TESTS:BOOL=ON \
 \
 -D PRESSIO_ENABLE_TPL_BLAS=ON \
--D BLAS_DIR=/opt/local \ 
+-D BLAS_DIR=<where-your-blas-is> \ 
 \
 -D PRESSIO_ENABLE_TPL_LAPACK=ON \
--D LAPACK_DIR=/opt/local \
+-D LAPACK_DIR=<where-your-lapack-is> \
 \
 -D PRESSIO_ENABLE_TPL_EIGEN=ON \
 -D EIGEN_INCLUDE_DIR=<where-your-eigen-is> \
@@ -25,7 +25,8 @@ cmake \
 -D PRESSIO_ENABLE_TPL_KOKKOS=ON \
 \
 -D PRESSIO_ENABLE_DEBUG_PRINT=ON \
--D CMAKE_INSTALL_PREFIX:PATH=../install \
+\
+-D CMAKE_INSTALL_PREFIX:PATH=<where-you-want-to-install-pressio> \
 <where-your-pressio-source-is>
 ```
 
@@ -43,6 +44,6 @@ cmake \
 -D GTEST_ROOT=<root-of-your-gtest> \
 \
 -D PRESSIO_ENABLE_DEBUG_PRINT=ON \
--D CMAKE_INSTALL_PREFIX:PATH=../install \
+-D CMAKE_INSTALL_PREFIX:PATH=<where-you-want-to-install-pressio> \
 <where-your-pressio-source-is>
 ```
