@@ -1,7 +1,6 @@
 Here is the residual API for LSPG: 
 
 ```c++
-
 class SampleResidualApi
 {
 public:
@@ -23,17 +22,6 @@ public:
   }
 
   template <typename step_t, typename ... Args>
-  residual_type timeDiscreteResidual(const step_t & step,
-  				     const scalar_type & time,
-  				     const scalar_type & dt,
-  				     Args && ... states) const
-  {
-    residual_type R(/* construct this somehow */);
-    this->timeDiscreteResidualImpl(step, time, dt, R, std::forward<Args>(states)... );
-    return R;
-  }
-
-  template <typename step_t, typename ... Args>
   void applyTimeDiscreteJacobian(const step_t & step,
   				 const scalar_type & time,
   				 const scalar_type & dt,
@@ -49,17 +37,22 @@ public:
     this->applyTimeDiscreteJacobianImpl(step, time, dt, B, id, A, std::forward<Args>(states)...);
   }
 
-  template <typename step_t, typename ... Args>
-  dense_matrix_type applyTimeDiscreteJacobian(const step_t & step,
-  					      const scalar_type & time,
-  					      const scalar_type & dt,
-  					      const dense_matrix_type & B,
-  					      int id,
-  					      Args && ... states) const
+
+  // methods to create objects storign the TD residual and the jacobian's action 
+  // these are only called by pressio at the beginning to create the objects
+  residual_type createTimeDiscreteResidualObject(const state_type & stateIn) const
   {
-    // first compute the time discrete Jacobian, J, then apply it to B
-    dense_matrix_type A(/* construct this somehow */;
-    this->applyTimeDiscreteJacobianImpl(step, time, dt, B, id, A, std::forward<Args>(states)...);
+    // construct and zero-initialize a time-discrete residual object R 
+    residual_type R(/* construct this somehow since this is app dependent*/);
+    return R;
+  }
+
+  dense_matrix_type createApplyTimeDiscreteJacobianObject(const state_type & stateIn,
+                                                          const dense_matrix_type & B) const
+ {
+    // construct and zero-initialize A 
+    //(where A should be of the right size to contain the result of A = tdJ * B)
+    dense_matrix_type A(/* construct A since you know how to do it */;
     return A;
   }
 
