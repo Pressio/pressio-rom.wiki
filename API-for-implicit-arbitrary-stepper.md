@@ -31,14 +31,14 @@ public:
     // timeDiscreteJacobianImpl<step_t>( step, time, f, std::forward<Args>(states)... );
   }
 
-  residual_type createTimeDiscreteResidual(const state_type & stateIn) const
+  residual_type createTimeDiscreteResidualObject(const state_type & stateIn) const
   {
     // initialize (depends on the app and data structure types used)
     residual_type R( /*whatever_it_needs_to_be_constructed*/ );
     return R;
   }
 
-  jacobian_type createTimeDiscreteJacobian(const state_type & stateIn) const
+  jacobian_type createTimeDiscreteJacobianObject(const state_type & stateIn) const
   {
     // initialize (depends on the app and data structure types used)
     jacobian_type J( /*whatever_it_needs_to_be_constructed*/ );
