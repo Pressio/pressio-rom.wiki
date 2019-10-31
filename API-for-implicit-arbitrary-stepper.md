@@ -2,7 +2,7 @@ The API to let user define how to do a single step.
 The user is in charge of computing the time-discrete operator at each step. 
 
 ```c++
-class ImplicitOdeArbitraryApi{
+class ExampleApiForArbitraryImplicitStepper{
 public:
   using scalar_type = 
   using state_type = 
