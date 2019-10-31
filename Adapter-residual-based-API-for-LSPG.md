@@ -16,7 +16,7 @@ public:
   			    const scalar_type & time,
   			    const scalar_type & dt,
   			    residual_type & R,
-  			    Args && ... states) const
+  			    Args & ... states) const
   {
     this->timeDiscreteResidualImpl(step, time, dt, R, std::forward<Args>(states)... );
   }
@@ -28,7 +28,7 @@ public:
   				 const dense_matrix_type & B,
   				 int id,
   				 dense_matrix_type & A,
-  				 Args && ... states) const
+  				 Args & ... states) const
   {
     // id is the state wrt which we compute time-discrete jacobian   
     // so when id=0, it means compute J = dR/dyn (i.e. wrt current state)
