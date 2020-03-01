@@ -4,7 +4,9 @@
 
 * `utils`: common functionalities, e.g., I/O helpers, static constants, etc;
 
-* `containers`: data strutures wrappers and linear algebra;
+* `containers`: data strutures wrappers;
+
+* `ops`: linear algebra;
 
 * `apps`: suites of mini-apps used for basic testing;
 
