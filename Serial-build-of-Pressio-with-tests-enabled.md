@@ -68,9 +68,8 @@ From the same directory, i.e. `${PRESSIO_REPOS}/pressio-builder`, run the comman
 	-pressio-src=${PRESSIO_REPOS}/pressio \
 	-target-dir=${PRESSIO_BUILDS} \
 	-gtest-path=${PRESSIO_BUILDS}/gtest/install \
-	-eigen-path=${PRESSIO_BUILDS}/eigen/install \
-	-cmake-generator-name=default \
-	-package-name=rom
+	-eigen-path=${PRESSIO_BUILDS}/eigen/install 
+	-cmake-generator-name=default_with_tests
 ```
 To learn more about the script's command line args, type `./main_pressio.sh -h`.
 
