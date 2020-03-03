@@ -42,7 +42,7 @@ You need to clone the following repos:
 ```bash
 cd ${PRESSIO_REPOS}
 git clone git@github.com:Pressio/pressio-builder.git
-git clone --recursive git@github.com:Pressio/pressio.git
+git clone git@github.com:Pressio/pressio.git
 ```
 
 <!---------------------------------------------------->
