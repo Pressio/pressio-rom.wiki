@@ -1,5 +1,7 @@
 To access the LSPG functionalities, one can choose among the following two APIs: 
 
-[Sample class](https://github.com/Pressio/pressio/wiki/api-velocity-based-lspg) satisfying the *velocity-based API* for running unsteady LSPG.
+[Velocity-based API for unsteady LSPG](https://github.com/Pressio/pressio/wiki/api-velocity-based-lspg-unsteady)
 
-[Sample class](https://github.com/Pressio/pressio/wiki/api-residual-based-lspg) satisfying the *residual-based API* for running unsteady LSPG.
+[Velocity-based API for unsteady LSPG](https://github.com/Pressio/pressio/wiki/api-velocity-based-lspg-steady)
+
+[Residual-based API](https://github.com/Pressio/pressio/wiki/api-residual-based-lspg) 
