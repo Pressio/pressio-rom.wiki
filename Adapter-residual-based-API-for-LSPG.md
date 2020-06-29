@@ -16,6 +16,8 @@ public:
   			    const scalar_type & time,
   			    const scalar_type & dt,
   			    residual_type & R,
+                            pressio::solvers::Norm normKind,
+                            scalar_type & normR,
   			    Args & ... states) const
   {
     this->timeDiscreteResidualImpl(step, time, dt, R, std::forward<Args>(states)... );
@@ -65,6 +67,8 @@ private:
 				const scalar_type & time,
 				const scalar_type & dt,
 				residual_type & R,
+                                pressio::solvers::Norm normKind,
+                                scalar_type & normR,
 				const state_type & yn,
 				const state_type & ynm1) const
   {
