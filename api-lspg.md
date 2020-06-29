@@ -1,4 +1,4 @@
-To access the LSPG functionalities, one can choose among the following two APIs: 
+To access the LSPG functionalities, the following APIs are available: 
 
 [Velocity-based API for unsteady LSPG](https://github.com/Pressio/pressio/wiki/api-velocity-based-lspg-unsteady)
 
