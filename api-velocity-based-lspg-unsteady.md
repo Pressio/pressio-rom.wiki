@@ -1,4 +1,4 @@
-The current **velocity-based API** for regular LSPG is:
+The current **continuous-time API** for regular LSPG is:
 ```c++
 class API{
 public:
