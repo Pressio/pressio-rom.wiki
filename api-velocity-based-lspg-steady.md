@@ -4,20 +4,23 @@ class LSPGVelocityAPI{
 public:
   using scalar_type = 
   using state_type = 
-  using velocity_type = 
-  using jacobian_type = 
+  using residual_type = 
   using dense_matrix_type = 
 
 public:
-  void velocity(const state_type  & state, 
-                velocity_type & f) const{
-    //...
+  residual_type createResidual() const{
+    residual_type r(/*whatever_it_needs_to_be_constructed*/);
+    return r;
   }
 
-  velocity_type velocity(const state_type & u) const{
-    velocity_type f(/*whatever_it_needs_to_be_constructed*/);
-    this->velocity(u, t, f);
-    return f;
+  // computes: A = Jac B
+  dense_matrix_type createApplyJacobianResult(const dense_matrix_type & B) const{
+    dense_matrix_type A( /*whatever_it_needs_to_be_constructed*/ );
+    return A;
+  }
+
+  void residual(const state_type  & state, residual_type & f) const{
+    //...
   }
 
   // computes: A = Jac B
@@ -25,14 +28,6 @@ public:
                      const dense_matrix_type & B,
                      dense_matrix_type & A) const{
     //...
-  }
-
-  // computes: A = Jac B
-  dense_matrix_type applyJacobian(const state_type & state,
-                                  const dense_matrix_type & B) const{
-    dense_matrix_type A( /*whatever_it_needs_to_be_constructed*/ );
-    this->applyJacobian(state, B, t, A);
-    return A;
   }
 };
 ```
