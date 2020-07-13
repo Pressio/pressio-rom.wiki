@@ -4,4 +4,4 @@ To access the LSPG functionalities, the following APIs are available:
 
 [Continuous-time API for steady LSPG](https://github.com/Pressio/pressio/wiki/api-lspg-steady)
 
-[Discrete-time API](https://github.com/Pressio/pressio/wiki/api-residual-based-lspg) 
+[Discrete-time API](https://github.com/Pressio/pressio/wiki/api-discrete-time-lspg) 
