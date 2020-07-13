@@ -51,7 +51,7 @@ public:
     // so when id=0, it means compute J = dR/dyn (i.e. wrt current state)
     // so when id=1, it means compute J = dR/dynm1 (i.e. wrt previous)
 
-    this->applyDiscreteTimeJacobianImpl(step, time, dt, B, id, A, std::forward<Args>(states)...);
+    this->applyDiscreteTimeJacobianImpl(step, time, dt, B, A, std::forward<Args>(states)...);
   }
 
 
