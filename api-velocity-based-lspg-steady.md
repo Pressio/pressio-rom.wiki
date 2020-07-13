@@ -1,6 +1,6 @@
 The current API for steady LSPG is:
 ```c++
-class LSPGVelocityAPI{
+class API{
 public:
   using scalar_type = 
   using state_type = 
