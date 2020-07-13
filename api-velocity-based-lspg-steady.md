@@ -1,4 +1,4 @@
-The current **velocity-based API** for regular LSPG is:
+The current API for steady LSPG is:
 ```c++
 class LSPGVelocityAPI{
 public:
