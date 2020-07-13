@@ -1,6 +1,6 @@
 The current **velocity-based API** for regular LSPG is:
 ```c++
-class LSPGVelocityAPI{
+class API{
 public:
   using scalar_type = 
   using state_type = 
