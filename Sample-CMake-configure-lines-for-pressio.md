@@ -3,8 +3,8 @@ Sample configure line for configuring `pressio` with both unit and regression te
 cmake \
 -D CMAKE_BUILD_TYPE:STRING=Debug \
 -D CMAKE_VERBOSE_MAKEFILE:BOOL=TRUE \
--D CMAKE_C_COMPILER:FILEPATH=<your-c-compiler-wrapper> \
--D CMAKE_CXX_COMPILER:FILEPATH=<your-cxx-compiler-wrapper> \
+-D CMAKE_C_COMPILER:FILEPATH=<your-c-compiler> \
+-D CMAKE_CXX_COMPILER:FILEPATH=<your-cxx-compiler> \
 -D PRESSIO_ENABLE_TESTS:BOOL=ON \
 \
 -D PRESSIO_ENABLE_TPL_EIGEN=ON \
