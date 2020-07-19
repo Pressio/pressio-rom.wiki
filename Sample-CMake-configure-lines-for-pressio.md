@@ -38,8 +38,7 @@ cmake \
 -D GTEST_ROOT=<root-of-your-gtest> \
 \
 -D PRESSIO_ENABLE_TPL_TRILINOS=ON \
--D TRILINOS_INC_DIR=<where-your-trilinos-include-is> \
--D TRILINOS_LIB_DIR=<where-your-trilinos-lib-is> \
+-D TRILINOS_ROOT=<root-of-your-trilinos-install> \
 -D PRESSIO_ENABLE_TPL_KOKKOS=ON \
 \
 -D PRESSIO_ENABLE_DEBUG_PRINT=ON \
