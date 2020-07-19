@@ -1,4 +1,22 @@
-Sample CMake configure line for configuring `pressio` with both unit and regression tests with mpi, trilinos, gtest and eigen enabled (provided you already have mpi, trilinos, gtest and eigen):
+Sample configure line for configuring `pressio` with both unit and regression tests with gtest and eigen enabled (provided you already have gtest and eigen):
+```bash
+cmake \
+-D CMAKE_BUILD_TYPE:STRING=Debug \
+-D CMAKE_VERBOSE_MAKEFILE:BOOL=TRUE \
+-D CMAKE_C_COMPILER:FILEPATH=<your-c-compiler-wrapper> \
+-D CMAKE_CXX_COMPILER:FILEPATH=<your-cxx-compiler-wrapper> \
+-D PRESSIO_ENABLE_TESTS:BOOL=ON \
+\
+-D PRESSIO_ENABLE_TPL_EIGEN=ON \
+-D EIGEN_INCLUDE_DIR=<where-your-eigen-is> \
+-D GTEST_ROOT=<root-of-your-gtest> \
+\
+-D PRESSIO_ENABLE_DEBUG_PRINT=ON \
+-D CMAKE_INSTALL_PREFIX:PATH=<where-you-want-to-install-pressio> \
+<where-your-pressio-source-is>
+```
+
+Sample configure line for configuring `pressio` with both unit and regression tests with mpi, trilinos, gtest and eigen enabled (provided you already have mpi, trilinos, gtest and eigen):
 ```bash
 cmake \
 -D CMAKE_BUILD_TYPE:STRING=Debug \
@@ -30,20 +48,3 @@ cmake \
 <where-your-pressio-source-is>
 ```
 
-Sample CMake configure line for configuring `pressio` with both unit and regression tests with gtest and eigen enabled:
-```bash
-cmake \
--D CMAKE_BUILD_TYPE:STRING=Debug \
--D CMAKE_VERBOSE_MAKEFILE:BOOL=TRUE \
--D CMAKE_C_COMPILER:FILEPATH=<your-c-compiler-wrapper> \
--D CMAKE_CXX_COMPILER:FILEPATH=<your-cxx-compiler-wrapper> \
--D PRESSIO_ENABLE_TESTS:BOOL=ON \
-\
--D PRESSIO_ENABLE_TPL_EIGEN=ON \
--D EIGEN_INCLUDE_DIR=<where-your-eigen-is> \
--D GTEST_ROOT=<root-of-your-gtest> \
-\
--D PRESSIO_ENABLE_DEBUG_PRINT=ON \
--D CMAKE_INSTALL_PREFIX:PATH=<where-you-want-to-install-pressio> \
-<where-your-pressio-source-is>
-```
