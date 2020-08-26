@@ -62,7 +62,7 @@ private:
   void discreteTimeResidualImpl(const step_t & step,
 				const scalar_type & time,
 				const scalar_type & dt,
-				residual_type & R,
+				discrete_time_residual_type & R,
                                 pressio::solvers::Norm normKind,
                                 scalar_type & normR,
 				const state_type & yn,
