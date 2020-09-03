@@ -12,6 +12,26 @@ open <where-your-cloned-pressio>/docs/html/index.html
 ``` 
 - Edit the .md pages inside `<where-your-cloned-pressio>/docs/pages` and repeat second step above `./doxygen.py ...` 
 
+Inside the markdown, you can use these commands: 
+- For writing math: 
+```
+@m_class{m-default}
+
+@f[
+    e^{i \pi} + 1 = 0 
+@f]
+```
+- For writing code: 
+```
+@m_class{m-code-figure} @parblock
+@code{.cpp}
+// this is the code
+printf("The answer to the universe and everything is %d.", 5*9);
+@endcode
+```
+
+
+
 
 
 # A more detailed version of how we got here
