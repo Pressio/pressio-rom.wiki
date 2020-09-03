@@ -10,7 +10,7 @@ cd <where-you-cloned-m.css>/m.css/documentation
 ./doxygen.py <where-your-cloned-pressio>/docs/conf.py
 open <where-your-cloned-pressio>/docs/html/index.html
 ``` 
-
+- Edit the .md pages inside `<where-your-cloned-pressio>/docs/pages` and repeat second step above `./doxygen.py ...` 
 
 
 
