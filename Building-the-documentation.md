@@ -1,5 +1,20 @@
 ## Building and creating documentation
 
+# Commands 
+
+- clone somewhere the `m.css` library: `git clone https://github.com/mosra/m.css.git`
+- clone pressio, checkout `doc_test` branch  
+- Do this: 
+```bash
+cd <where-you-cloned-m.css>/m.css/documentation
+./doxygen.py <where-your-cloned-pressio>/docs/conf.py
+open <where-your-cloned-pressio>/docs/html/index.html
+``` 
+
+
+
+
+# A more detailed version of how we got here
 The m.css documentation is highly dependent on Doxygen. That being said, we start by initializing doxygen on the main directory:
 
 ```
