@@ -11,7 +11,7 @@ cd <where-you-cloned-m.css>/m.css/documentation
 open <where-your-cloned-pressio>/docs/html/index.html
 ``` 
 - Edit the .md pages inside `<where-your-cloned-pressio>/docs/pages` and repeat second step above `./doxygen.py ...` 
-- make sure you don't commit the subdirectories <where-your-cloned-pressio>/docs/{html,xml,latex}, ONLY commit the `<where-your-cloned-pressio>/docs/pages` one.
+- make sure you don't commit the subdirectories `<where-your-cloned-pressio>/docs/{html,xml,latex}`, ONLY commit the `<where-your-cloned-pressio>/docs/pages` one.
 
 Inside the markdown, you can use these commands: 
 - For writing math: 
