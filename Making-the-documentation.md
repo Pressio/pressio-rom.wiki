@@ -3,7 +3,7 @@
 # Commands 
 
 - clone somewhere the `m.css` library: `git clone https://github.com/mosra/m.css.git`
-- clone pressio, checkout `doc_test` branch  
+- clone pressio, checkout `master` or some other branch  
 - Do this: 
 ```bash
 cd <where-you-cloned-m.css>/m.css/documentation
@@ -11,7 +11,7 @@ cd <where-you-cloned-m.css>/m.css/documentation
 open <where-your-cloned-pressio>/docs/html/index.html
 ``` 
 - Edit the .md pages inside `<where-your-cloned-pressio>/docs/pages` and repeat second step above `./doxygen.py ...` 
-- make sure you don't commit the subdirectories `<where-your-cloned-pressio>/docs/{html,xml,latex}`, ONLY commit the `<where-your-cloned-pressio>/docs/pages` one.
+- once done, commit the files in the subdirectories `<where-your-cloned-pressio>/docs/{html,xml,latex}` as well as those in `<where-your-cloned-pressio>/docs/pages`.
 
 Inside the markdown, you can use these commands: 
 - For writing math: 
