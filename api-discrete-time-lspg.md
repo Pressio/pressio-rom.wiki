@@ -83,10 +83,6 @@ private:
 				     const state_t & yn,
 				     const state_t & ynm1) const
   {
-    // id is the state wrt which we compute time-discrete jacobian   
-    // so when id=0, it means compute J = dR/dyn (i.e. wrt current state)
-    // so when id=1, it means compute J = dR/dynm1 (i.e. wrt previous)
-
     // compute Jacobian
     // compute time discrete Jacobian
     // compute A = J * B
